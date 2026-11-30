@@ -369,6 +369,8 @@ def cmd_show(doi):
         ep = europepmc_abstract(w["doi"])   # Crossref 沒有摘要：跟 add 一樣再問 Europe PMC
         if ep:
             out.append("摘要（Europe PMC）：" + ep)
+        elif EPMC_FAILED:
+            out.append(f"摘要：Crossref 沒有摘要，Europe PMC 這次沒回應（{EPMC_FAILED}），等一下再 show 一次，或打開 https://doi.org/{w['doi']} 讀。")
         else:
             out.append(f"摘要：查不到摘要（Crossref 與 Europe PMC 都沒有），請打開 https://doi.org/{w['doi']} 讀。")
     out.append(f"SHOW OK doi={w['doi']} year={w['year'] or 'unknown'}" + (" source=offline" if src == "offline" else ""))
@@ -411,12 +413,17 @@ def make_key(authors, year, existing):
     return key
 
 
+EPMC_FAILED = ""   # Europe PMC 這次沒回應的原因（空字串＝有回應）
+
+
 def europepmc_abstract(doi):
+    global EPMC_FAILED
     url = ("https://www.ebi.ac.uk/europepmc/webservices/rest/search?" +
            urllib.parse.urlencode({"query": f'DOI:"{doi}"', "resultType": "core", "format": "json"}))
     try:
         d = get_json(url, timeout=30)
-    except NetError:
+    except NetError as e:
+        EPMC_FAILED = e.detail
         return ""
     for r in (d or {}).get("resultList", {}).get("result", []):
         if (r.get("doi") or "").lower() == doi.lower() and r.get("abstractText"):
@@ -485,13 +492,15 @@ def cmd_add(doi):
             body += ["", offline_credit(w)]
     elif src == "offline":
         body = head + ["", offline_no_abstract(w["doi"]) + "。"]
+    elif EPMC_FAILED:
+        body = head + ["", f"這次沒存到摘要：Crossref 沒有摘要，Europe PMC 沒回應（{EPMC_FAILED}）。請用 uv run tools/papers.py show {w['doi']} 再查一次，或打開 https://doi.org/{w['doi']} 讀。"]
     else:
         body = head + ["", f"查不到摘要，請自己打開 https://doi.org/{w['doi']} 讀。"]
     (ABS / f"{key}.txt").write_text("\n".join(body) + "\n", encoding="utf-8", newline="\n")
     n = len(read_entries())
     out = [OFFLINE_NOTE] if src == "offline" else []
     out += [f"加進 source/refs.bib：{key}（{author_short(w['authors'])}，{w['year']}，{w['journal']}）",
-            f"摘要存在 source/abstracts/{key}.txt" + ("" if abstract else ("（離線候選不附這一篇的摘要）" if src == "offline" else "（查不到摘要）")),
+            f"摘要存在 source/abstracts/{key}.txt" + ("" if abstract else ("（離線候選不附這一篇的摘要）" if src == "offline" else ("（Europe PMC 這次沒回應，沒存到摘要）" if EPMC_FAILED else "（查不到摘要）"))),
             "提醒：書目是 Crossref 給的，可能缺卷期頁或作者大小寫不對；請自己打開 https://doi.org/" + w["doi"] + " 對一次原文頁。",
             f"ADD OK key={key} refs={n} abstract={'yes' if abstract else 'no'}" + (" source=offline" if src == "offline" else "")]
     return out, 0

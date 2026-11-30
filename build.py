@@ -26,7 +26,7 @@ OUT = ROOT / "output"
 MAIN = SRC / "main.tex"
 REFS = SRC / "refs.bib"
 OVERLEAF_FILES = ["main.tex", "refs.bib", "numbers.tex", "table1.tex", "fig1.png", "practice_data.csv"]
-ALLOWED_NUMBERS = {"0", "100", "95"}   # 設計上的固定值（0 到 100 分、95% 信賴區間），可以直接寫
+ALLOWED_NUMBERS = {"0", "100", "95", "0.05"}   # 設計上的固定值（0 到 100 分、95% 信賴區間、p 的門檻 0.05），可以直接寫
 sys.path.insert(0, str(ROOT / "tools"))
 from doctor import find_tool   # 跟 tools/doctor.py 用同一段程式找 gnuplot、xelatex、bibtex（PATH 找不到再找常見安裝位置）
 TOOLS = {}
