@@ -1,7 +1,7 @@
 # AGENTS.md：在這個資料夾幫學生寫小論文的 AI，開始前先讀這份
 
 > 這是《資訊科技與應用》W13 的「預設資料夾」（資料夾名 `w13-paper-kit`），從老師做研究用的論文範本簡化而來。
-> **先讀順序：AGENTS.md（這份，規則）→ SETUP.md（裝工具、接 MCP）→ WORKFLOW.md（一步一步怎麼做）。**
+> **先讀順序：README.md（從這裡開始、整條流程一覽）→ AGENTS.md（這份，規則）→ SETUP.md（裝工具、接 MCP）→ WORKFLOW.md（一步一步怎麼做）。**
 > Codex、Antigravity、OpenCode、Grok 讀這份；Claude 讀 `CLAUDE.md`、Gemini 讀 `GEMINI.md`，兩份都只是叫你來讀這份，所以大家照同一份規則。
 > 用聊天 AI（網頁版）的同學：把這份全文貼給它當第一句話，再開始問。
 
@@ -23,7 +23,7 @@ tools/new_paper.py       開一篇空白的論文（示範收到 示範/）：uv
 tools/paper_mcp.py       同一批工具的 MCP 版（伺服器名 paper-kit；設定在 .mcp.json）
 tools/offline_pack.json  連不上 Crossref 時用的離線候選（2026-11-30 抓的真紀錄）
 tools/skeleton/          空白論文的骨架（new_paper 會用）
-tools/data-tool.html     網頁版：沒有 Python 的電腦也能做資料、算數字、產圖（路線 B）
+tools/data-tool.html     網頁版：沒有 agent 可用時（路線 B，備案）也能做資料、算數字、產圖
 source/make_data.py      做練習資料（固定種子）→ source/data/practice_data.csv
 source/analyze.py        算所有數字 → output/numbers.tex（代號）、output/table1.tex（表 1）
 source/fig1.gp           gnuplot 畫圖 1 → output/fig1.png

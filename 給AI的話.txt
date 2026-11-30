@@ -1,7 +1,10 @@
 給 AI 的話（一段一段複製去用；【】裡換成你自己的）
 ====================================================
 
-【路線 A：自己筆電有 Codex／Claude／Antigravity，在 w13-paper-kit 資料夾裡打開】
+【路線 A：有 AI agent（自己的筆電或教室電腦都算）；還沒有資料夾就貼 G0，已經在 w13-paper-kit 資料夾裡打開了就從 A0 開始】
+
+G0 從 GitHub 開始（還沒有資料夾的人貼這句；貼了就不用再貼 A0）
+請把 https://github.com/cwstedctw/w13-paper-kit 下載到這台電腦（用 git clone；沒有 git 就下載 ZIP 解壓），進到那個資料夾，先讀 README.md、AGENTS.md、SETUP.md、WORKFLOW.md，回一行報到，再照 SETUP.md 檢查這台電腦的工具，把檢查表和最後一行給我看。缺的先告訴我要裝什麼、多大，我同意才裝。
 
 A0 裝工具、接線
 請先讀這個資料夾的 AGENTS.md、SETUP.md、WORKFLOW.md。讀完先照 AGENTS.md 回一行報到，再照 SETUP.md 檢查這台電腦的工具：缺的先告訴我要裝什麼、多大，我同意才裝。裝好後執行 uv run tools/doctor.py，把整張表和最後一行給我看。
@@ -52,7 +55,7 @@ Z1 老師示範，或想先看一遍的人
 請讀 AGENTS.md、SETUP.md、WORKFLOW.md，照 WORKFLOW.md〈老師示範〉那一節從頭做到第一版 PDF。題目用預設的；文獻搜到以後先把候選和摘要給我看，我選了才加；其他步驟不用每一步問我。做完給我一張表：每一步的指令、最後一行、產出的檔。
 
 
-【路線 B：教室電腦，用聊天 AI（網頁）＋Overleaf】
+【路線 B：沒有 agent 可用時的備案（或裝工具卡超過 5 分鐘），用網頁小工具＋聊天 AI（網頁）＋Overleaf】
 
 B1 第一句（整段複製貼給聊天 AI；跟學生頁「給聊天 AI 的規則短版」一樣）
 你是我的寫作助手，幫我寫一篇用練習資料的中文小論文。請照下面六條做：

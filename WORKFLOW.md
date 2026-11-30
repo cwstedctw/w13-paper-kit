@@ -4,6 +4,13 @@
 > 每一步都寫：**目的、指令、應該看到的最後一行、失敗怎麼辦、要不要停下來問學生**。指令都在這個資料夾裡執行（Windows 用 PowerShell，Mac 用終端機）。
 > 每個指令的最後一行都是總結；把那一行原文給學生看，不要改寫、不要只說「成功了」。
 
+## 第 0 步　拿到資料夾
+
+- 有 git：`git clone https://github.com/cwstedctw/w13-paper-kit.git`，再進到 `w13-paper-kit` 資料夾。
+- 沒有 git：在 https://github.com/cwstedctw/w13-paper-kit 按 Code → Download ZIP，解壓縮後的資料夾叫 `w13-paper-kit-main`（內容一樣）。或從課程網下載老師的壓縮檔（解出來叫 `w13-paper-kit`）。
+- ⚠️ Mac 終端機的 `unzip` 解 GitHub 的 ZIP 會在中文檔名（`給AI的話.txt`、`練習/`）出錯：改用 Finder 點兩下解壓，或 `ditto -x -k <ZIP 檔> <要解到的資料夾>`。
+- 之後所有指令都在這個資料夾裡執行。
+
 ## 兩種跑法
 
 - **〈陪學生一步一步做〉（預設）**：每一步做完就停，把最後一行給學生看，問他下一步。標了「停下來問」的地方一定要等學生回答。
