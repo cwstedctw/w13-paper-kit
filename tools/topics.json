@@ -1,0 +1,121 @@
+{
+  "說明": "現成題目：uv run tools/new_paper.py --list-topics 列出來，--topic <代號> 用它開一篇空白的論文（寫進 source/topic.json）。數字都是做練習資料用的設定，不是真的調查結果；分數不對應任何正式量表。欄位意思見 AGENTS.md〈換題目〉。",
+  "topics": [
+    {
+      "id": "phone-sleep",
+      "question": "每天滑手機比較久的人，睡得比較少嗎？",
+      "keywords": [
+        "smartphone use sleep duration college students",
+        "bedtime smartphone use sleep quality university students"
+      ],
+      "topic": {
+        "title": "每天滑手機的時間與睡眠時數",
+        "n": 40,
+        "x_col": "phone_hours",
+        "x_name": "每天滑手機時間",
+        "x_unit": "小時",
+        "x_label_en": "Phone use per day (hours)",
+        "x_mean": 4.5,
+        "x_sd": 1.5,
+        "x_min": 0.5,
+        "x_max": 10.0,
+        "y_col": "sleep_minutes",
+        "y_name": "每晚睡眠時間",
+        "y_unit": "分鐘",
+        "y_label_en": "Sleep per night (minutes)",
+        "y_base": 460,
+        "y_slope": -12,
+        "y_noise": 35,
+        "y_min": 240,
+        "y_max": 600
+      }
+    },
+    {
+      "id": "sleep-score",
+      "question": "睡得比較多的大學生，考試分數比較高嗎？（跟示範論文同一組數字）",
+      "keywords": [
+        "sleep duration academic performance college students",
+        "sleep quality grade point average university students"
+      ],
+      "topic": {
+        "title": "睡眠時間與考試成績",
+        "n": 40,
+        "x_col": "sleep_hours",
+        "x_name": "每晚平均睡眠時間",
+        "x_unit": "小時",
+        "x_label_en": "Sleep per night (hours)",
+        "x_mean": 6.6,
+        "x_sd": 1.0,
+        "x_min": 4.0,
+        "x_max": 9.5,
+        "y_col": "score",
+        "y_name": "期中考分數",
+        "y_unit": "分",
+        "y_label_en": "Exam score (points)",
+        "y_base": 47,
+        "y_slope": 4,
+        "y_noise": 7,
+        "y_min": 0,
+        "y_max": 100
+      }
+    },
+    {
+      "id": "social-anxiety",
+      "question": "每天用社群媒體比較久的人，焦慮分數比較高嗎？",
+      "keywords": [
+        "social media use anxiety university students",
+        "problematic social media use university students"
+      ],
+      "topic": {
+        "title": "每天用社群媒體的時間與焦慮分數",
+        "n": 40,
+        "x_col": "social_hours",
+        "x_name": "每天用社群媒體時間",
+        "x_unit": "小時",
+        "x_label_en": "Social media use per day (hours)",
+        "x_mean": 3.5,
+        "x_sd": 1.5,
+        "x_min": 0.5,
+        "x_max": 8.0,
+        "y_col": "anxiety_score",
+        "y_name": "焦慮分數",
+        "y_unit": "分",
+        "y_label_en": "Anxiety score (points)",
+        "y_base": 12,
+        "y_slope": 1.5,
+        "y_noise": 6,
+        "y_min": 0,
+        "y_max": 40
+      }
+    },
+    {
+      "id": "exercise-mood",
+      "question": "每週運動比較多的人，心情低落分數比較低嗎？",
+      "keywords": [
+        "physical activity depressive symptoms college students",
+        "exercise depression university students"
+      ],
+      "topic": {
+        "title": "每週運動時數與心情低落分數",
+        "n": 40,
+        "x_col": "exercise_hours",
+        "x_name": "每週運動時數",
+        "x_unit": "小時",
+        "x_label_en": "Exercise per week (hours)",
+        "x_mean": 4.0,
+        "x_sd": 2.0,
+        "x_min": 0.0,
+        "x_max": 12.0,
+        "y_col": "low_mood_score",
+        "y_name": "心情低落分數",
+        "y_unit": "分",
+        "y_label_en": "Low mood score (points)",
+        "y_base": 18,
+        "y_slope": -1,
+        "y_noise": 5,
+        "y_min": 0,
+        "y_max": 30
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+% !TEX program = xelatex
+% main.tex：論文本文。示範題目＝大學生的睡眠時間與考試成績（用練習資料）。
+% 規則（AGENTS.md）：結果數字只用 numbers.tex 的代號（例如 \Rval）；引用只用 refs.bib 有的代號；
+% 文獻只寫它摘要真的寫的事；練習資料一定要寫明是練習資料；相關不寫成因果。
+% 本機：uv run build.py（會自己跑 xelatex → bibtex → xelatex ×2）。
+% Overleaf：Menu → Compiler 選 XeLaTeX，先點開這個檔，再按 Recompile。
+\documentclass[11pt,a4paper]{article}
+\usepackage{xeCJK}
+\IfFontExistsTF{Noto Serif CJK TC}{\setCJKmainfont{Noto Serif CJK TC}}{\IfFontExistsTF{Microsoft JhengHei}{\setCJKmainfont{Microsoft JhengHei}}{\setCJKmainfont{Songti TC}}}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\refname}{參考文獻}
+\renewcommand{\figurename}{圖}
+\renewcommand{\tablename}{表}
+\linespread{1.3}
+
+\input{numbers.tex}  % 所有結果數字（build 或網頁小工具產生）
+
+\title{大學生的睡眠時間與考試成績：\\一份練習資料的示範分析}
+\author{資訊科技與應用 W13 示範（換成你的稱呼，可用化名）}
+\date{2026 年 11 月}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\fbox{\parbox{0.9\linewidth}{\small \textbf{練習資料聲明：}本文的資料是電腦用亂數產生的練習資料（種子 \Seed，共 \Ntotal{} 筆），不是真的調查，結果不能當作任何人睡眠或成績的證據。}}
+\end{center}
+
+\begin{abstract}
+睡眠跟學習有關，是許多研究關心的題目。本文用一份練習資料示範一篇小論文從問題、資料、分析到討論的完整流程。資料共 \Ntotal{} 筆，每筆有\XName{}與\YName{}兩個變項。結果顯示兩者呈正相關（$r = \Rval$，$p$~\Pval），\XName{}每多一\XUnit{}，\YName{}平均多 \Slope{} \YUnit{}。這只是「一起變動」的關係，不能說明睡多就會考高分；而且資料是照「睡多一點、分數高一點」的設定產生的，結果本來就會這樣，所以不能當作證據。
+\end{abstract}
+
+\section{前言}
+大學生睡不夠、白天想睡的情形很常見；有一篇回顧文章整理指出，約一半的大學生表示白天想睡、約七成睡眠不足，睡眠不足和成績較低、學習受影響有關 \cite{hershner2014}。另一篇較早的回顧則指出，這個領域多數研究是在自然情境下觀察睡眠和成績一起變動的相關研究，只有部分研究真的去限制或改善學生的睡眠 \cite{curcio2006}。
+
+近年有研究改用穿戴式裝置客觀記錄睡眠。Okano 等人在一門大學化學入門課發給學生穿戴式裝置，完成研究的學生中，睡眠品質較好、時間較長、作息較規律的人成績也較好；但考試前一晚睡得如何和那次考試成績沒有關係 \cite{okano2019}。Creswell 等人在三所大學的五個研究中，用學期初一個月的睡眠記錄預測大一學生期末的學業平均成績，發現每晚睡得越久，期末成績越好 \cite{creswell2023}。
+
+本文想回答的問題是：\textbf{大學生每晚平均睡眠時間和期中考分數有沒有關係？}因為是課堂練習，我們不做真的調查，而是用電腦產生一份練習資料，示範整個分析和寫作的流程。
+
+\section{方法}
+\subsection{資料}
+資料由起始包的 \texttt{make\_data.py} 用固定的亂數種子產生，共 \Ntotal{} 筆，每筆代表一位「假想」的學生，有兩個變項：\XName{}（單位：\XUnit{}，取到小數一位）與\YName{}（單位：\YUnit{}，0 到 100 的整數）。產生時刻意設定\YName{}會隨著\XName{}增加而變高，再加上每個人的隨機差異。同一個種子每次產生的資料完全相同，別人可以照著重做一次。
+
+\subsection{分析}
+先算兩個變項的平均、標準差、最小值與最大值（表~\ref{tab:desc}），再畫散點圖看兩者的關係（圖~\ref{fig:scatter}）。接著用皮爾森相關係數 $r$ 看兩個變項一起變動的程度，報告 95\% 信賴區間與雙尾檢定的 $p$ 值，並用簡單線性迴歸估計斜率。所有數字都由 \texttt{analyze.py} 從資料算出，論文裡沒有手打的數字。
+
+\section{結果}
+表~\ref{tab:desc} 是兩個變項的描述統計。\Ntotal{} 位假想學生的\XName{}平均 \XMean{} \XUnit{}（標準差 \XSD{}），範圍從 \XMin{} 到 \XMax{} \XUnit{}；\YName{}平均 \YMean{} \YUnit{}（標準差 \YSD{}），範圍從 \YMin{} 到 \YMax{} \YUnit{}。
+
+\begin{table}[htbp]
+  \centering
+  \caption{兩個變項的描述統計（練習資料，$n = \Ntotal$）}
+  \label{tab:desc}
+  \input{table1.tex}
+\end{table}
+
+圖~\ref{fig:scatter} 中，點大致從左下往右上分布。兩者呈正相關，$r = \Rval$（95\% 信賴區間 \Rlow{} 到 \Rhigh{}），$t(\DF) = \Tval$，$p$~\Pval。迴歸斜率為 \Slope{}：\XName{}每多一\XUnit{}，\YName{}平均多 \Slope{} \YUnit{}。$r^2$ 為 \Rsq\%，也就是\YName{}的差異中，約有 \Rsq\% 跟\XName{}一起變動，其餘來自其他因素。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\linewidth]{fig1.png}
+  \caption{\XName{}與\YName{}的散點圖（練習資料）。每一點是一位假想學生，線是迴歸線；Y 軸從 0 畫到 100，沒有截斷。}
+  \label{fig:scatter}
+\end{figure}
+
+\section{討論}
+在這份練習資料裡，睡得比較久的假想學生，分數也比較高。方向和 Okano 等人 \cite{okano2019}、Creswell 等人 \cite{creswell2023} 用真實資料得到的結果相同，但這\textbf{不能}算是支持他們的證據：我們的資料是照「睡多一點、分數高一點」的設定產生的，結果本來就會這樣。
+
+就算資料是真的，相關也不等於因果。睡得久和分數高可能同時來自別的原因，例如課業比較輕鬆、作息比較規律，或身體比較健康。要知道睡眠是不是真的會影響成績，需要像回顧文章提到的那種實際改變睡眠的研究 \cite{curcio2006}。
+
+\subsection{限制}
+第一，資料是練習資料，不是真的調查。第二，只有 \Ntotal{} 筆，而且只看兩個變項，沒有考慮其他可能的原因。第三，真實研究裡「每晚睡多久」多半靠自己回想，會有誤差；Okano 等人與 Creswell 等人用穿戴式裝置客觀記錄睡眠 \cite{okano2019,creswell2023}，比較不受回想誤差影響。
+
+\section*{AI 使用聲明}
+本文的寫作流程示範用到 AI 工具（寫你實際用的工具名稱）：請它依照起始包的規則草擬各節文字。所有數字由程式從資料算出；每一篇文獻都由人用 DOI 回查過題目、作者與年份，文獻描述只取摘要寫到的內容；AI 寫的每一句都由人讀過、改過。（換成你自己真的做過的事。）
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

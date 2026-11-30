@@ -1,0 +1,55 @@
+% refs.bib：這份論文可以引用的文獻，只有這四篇。
+% 每一篇都是 2026-11-27 用 DOI 向 doi.org 取回 BibTeX（curl -LH "Accept: application/x-bibtex" https://doi.org/DOI），
+% 再拿 Crossref（api.crossref.org/works/DOI）和 Europe PMC 對過題目、作者、年份、卷期頁。
+% 取回來就缺的欄位，老師照 Crossref／Europe PMC 補上，並在該篇上面寫明補了什麼。
+% 代號（每篇第一行大括號後面、逗號前面那串）是老師取的短名：第一作者姓＋年份。
+% 注意：BibTeX 會把任何一個小老鼠符號當成一篇文獻的開頭，連註解裡的也算，所以這個檔的註解不寫那個符號。
+% 給 AI 的規則：不准在這個檔加文獻；要加，先查到 DOI、用 doi.org 取回、自己核對過，再由你（人）加進來。
+
+% 補了 pages = {16}（文章編號；doi.org 給的沒有，Crossref 的 article-number 是 16）
+@article{okano2019,
+  title = {Sleep quality, duration, and consistency are associated with better academic performance in college students},
+  author = {Okano, Kana and Kaczmarzyk, Jakub R. and Dave, Neha and Gabrieli, John D. E. and Grossman, Jeffrey C.},
+  journal = {npj Science of Learning},
+  volume = {4},
+  number = {1},
+  pages = {16},
+  year = {2019},
+  doi = {10.1038/s41539-019-0055-z}
+}
+
+% 補了 pages = {e2209123120}（文章編號，Crossref 的 article-number）
+@article{creswell2023,
+  title = {Nightly sleep duration predicts grade point average in the first year of college},
+  author = {Creswell, J. David and Tumminia, Michael J. and Price, Stephen and Sefidgar, Yasaman and Cohen, Sheldon and Ren, Yiyi and Brown, Jennifer and Dey, Anind K. and Dutcher, Janine M. and Villalba, Daniella and Mankoff, Jennifer and Xu, Xuhai and Creswell, Kasey and Doryab, Afsaneh and Mattingly, Stephen and Striegel, Aaron and Hachen, David and Martinez, Gonzalo and Lovett, Marsha C.},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume = {120},
+  number = {8},
+  pages = {e2209123120},
+  year = {2023},
+  doi = {10.1073/pnas.2209123120}
+}
+
+% 補了 volume = {6}、pages 改成 73--84（doi.org 只給 pages={73}、沒有卷；照 Europe PMC）
+@article{hershner2014,
+  title = {Causes and consequences of sleepiness among college students},
+  author = {Hershner, Shelley and Chervin, Ron},
+  journal = {Nature and Science of Sleep},
+  volume = {6},
+  pages = {73--84},
+  year = {2014},
+  doi = {10.2147/NSS.S62907}
+}
+
+% 作者改了大小寫與姓：doi.org 給的是 CURCIO, G and FERRARA, M and DEGENNARO, L（全大寫、De Gennaro 黏成一個字），
+% 照 Europe PMC 改成 Curcio G, Ferrara M, De Gennaro L
+@article{curcio2006,
+  title = {Sleep loss, learning capacity and academic performance},
+  author = {Curcio, G. and Ferrara, M. and De Gennaro, L.},
+  journal = {Sleep Medicine Reviews},
+  volume = {10},
+  number = {5},
+  pages = {323--337},
+  year = {2006},
+  doi = {10.1016/j.smrv.2005.11.001}
+}

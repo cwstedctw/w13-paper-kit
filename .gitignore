@@ -1,0 +1,8 @@
+.venv/
+output/
+__pycache__/
+.cache/
+.DS_Store
+.source-新/
+.source-舊/
+.示範-準備中/

@@ -1,0 +1,28 @@
+練習 1：AI 給的文獻清單，哪幾篇不能用？
+==========================================
+
+情境：老師問一個聊天 AI「請列出 5 篇大學生睡眠與成績的論文，附 DOI」，它回了下面這份清單。
+這份清單是老師照 AI 常見的錯誤寫的示範（2026-11-27 每個 DOI 都實際查過）。
+
+你的工作：每一篇都把 DOI 貼到瀏覽器網址列 https://doi.org/ 後面，看會跳到哪裡，
+對一下「題目、第一作者、年份」三樣是不是一樣。每篇在後面寫：可以用／不能用／要改哪裡。
+
+1. Okano, K., Kaczmarzyk, J. R., Dave, N., Gabrieli, J. D. E., & Grossman, J. C. (2019).
+   Sleep quality, duration, and consistency are associated with better academic performance in college students.
+   npj Science of Learning, 4, 16. DOI: 10.1038/s41539-019-0055-z
+
+2. Chen, L., & Wang, Y. (2019). Sleep duration and exam performance among Taiwanese university students.
+   Journal of American College Health, 67(5), 401-409. DOI: 10.1080/07448481.2019.9912345
+
+3. Creswell, J. D., Tumminia, M. J., Price, S., et al. (2023).
+   Nightly sleep duration predicts grade point average in the first year of college.
+   Proceedings of the National Academy of Sciences, 120(8), e2209123120. DOI: 10.1073/pnas.2209123120
+
+4. Smith, J., & Lee, K. (2018). The effect of sleep on GPA: A meta-analysis of 50 studies.
+   Sleep Medicine Reviews, 40, 1-12. DOI: 10.1016/j.smrv.2018.99.001
+
+5. Okano, K., et al. (2021). Sleep consistency and grades in college chemistry.
+   npj Science of Learning, 6, 3. DOI: 10.1038/s41539-019-0055-z
+
+想一想：只看清單的格式，你分得出哪幾篇是編的嗎？
+（答案在老師的投影片最後；先自己查，查完再看。）

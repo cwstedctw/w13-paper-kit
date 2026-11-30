@@ -1,0 +1,11 @@
+# 用 uv 管 Python：第一次跑 `uv run build.py`，uv 會自己準備好 Python（裝在這個資料夾的 .venv/，不動電腦原本的 Python）。
+# 這個起始包只用 Python 內建模組，沒有要裝的套件。
+[project]
+name = "w13-paper-kit"
+version = "0.2.0"
+description = "資訊科技與應用 W13：跟 AI 一起寫一篇小論文的起始包（學生版）"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false

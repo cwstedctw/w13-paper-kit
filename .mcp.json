@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "paper-kit": {
+      "command": "uv",
+      "args": ["run", "tools/paper_mcp.py"]
+    }
+  }
+}

@@ -1,0 +1,1392 @@
+{
+ "說明": "預設資料夾附的離線候選：連不上 Crossref 或被限流時，tools/papers.py 的 search、show、add 改用這裡。每一篇都是 2026-11-30 用 tools/papers.py 同一個 User-Agent 從 api.crossref.org 查回來的原始紀錄（只留書目欄位）。摘要只留開放授權（Creative Commons）的那幾篇，並在 license、license_name 註明；其他篇不附摘要（出版社保留權利），請打開 DOI 讀。license＝Crossref 的授權網址（沒有就空字串）。 not_found 是練習 1 兩個假 DOI 在 2026-11-30 查過、Crossref 與 doi.org 都沒有的紀錄。",
+ "fetched": "2026-11-30",
+ "source": "https://api.crossref.org/works/<DOI>（摘要後備：Europe PMC REST search）",
+ "topics": [
+  {
+   "name": "大學生的睡眠與學業成績（示範論文那四篇＋其他）",
+   "query": "sleep duration academic performance college students",
+   "dois": [
+    "10.1038/s41539-019-0055-z",
+    "10.1073/pnas.2209123120",
+    "10.2147/nss.s62907",
+    "10.1016/j.smrv.2005.11.001",
+    "10.1080/07448481.2010.483708",
+    "10.1007/s11325-009-0282-2",
+    "10.1016/j.sleepx.2019.100005"
+   ]
+  },
+  {
+   "name": "大學生滑手機與睡眠（從空的示範用的題目）",
+   "query": "smartphone use sleep duration college students",
+   "dois": [
+    "10.2196/77796",
+    "10.4103/shb.shb_44_18",
+    "10.3389/fpubh.2026.1894257",
+    "10.1038/s41598-026-42454-7",
+    "10.1080/15402002.2025.2544969",
+    "10.26689/ijgpn.v3ispecial.13938"
+   ]
+  },
+  {
+   "name": "大學生使用社群媒體與焦慮",
+   "query": "social media use anxiety university students",
+   "dois": [
+    "10.3389/fcomm.2022.900257",
+    "10.1177/00332941231190326",
+    "10.1097/md.0000000000050740",
+    "10.1016/j.addbeh.2025.108515",
+    "10.3390/healthcare14203537",
+    "10.3389/fpsyg.2026.1995747"
+   ]
+  },
+  {
+   "name": "大學生的運動量與憂鬱症狀",
+   "query": "physical activity depressive symptoms college students",
+   "dois": [
+    "10.1123/jpah.5.4.516",
+    "10.3389/fpsyg.2026.1704433",
+    "10.3389/fpsyg.2025.1726761",
+    "10.3390/ijerph18105121",
+    "10.3390/ijerph21040401",
+    "10.1080/07448481.2023.2252503"
+   ]
+  }
+ ],
+ "works": {
+  "10.1038/s41539-019-0055-z": {
+   "DOI": "10.1038/s41539-019-0055-z",
+   "type": "journal-article",
+   "title": [
+    "Sleep quality, duration, and consistency are associated with better academic performance in college students"
+   ],
+   "author": [
+    {
+     "given": "Kana",
+     "family": "Okano"
+    },
+    {
+     "given": "Jakub R.",
+     "family": "Kaczmarzyk"
+    },
+    {
+     "given": "Neha",
+     "family": "Dave"
+    },
+    {
+     "given": "John D. E.",
+     "family": "Gabrieli"
+    },
+    {
+     "given": "Jeffrey C.",
+     "family": "Grossman"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2019,
+      10,
+      1
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      10,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "npj Science of Learning"
+   ],
+   "volume": "4",
+   "issue": "1",
+   "article-number": "16",
+   "is-referenced-by-count": 272,
+   "abstract": "Abstract Although numerous survey studies have reported connections between sleep and cognitive function, there remains a lack of quantitative data using objective measures to directly assess the association between sleep and academic performance. In this study, wearable activity trackers were distributed to 100 students in an introductory college chemistry class (88 of whom completed the study), allowing for multiple sleep measures to be correlated with in-class performance on quizzes and midterm examinations. Overall, better quality, longer duration, and greater consistency of sleep correlated with better grades. However, there was no relation between sleep measures on the single night before a test and test performance; instead, sleep duration and quality for the month and the week before a test correlated with better grades. Sleep measures accounted for nearly 25% of the variance in academic performance. These findings provide quantitative, objective evidence that better quality, longer duration, and greater consistency of sleep are strongly associated with better academic performance in college. Gender differences are discussed.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.1073/pnas.2209123120": {
+   "DOI": "10.1073/pnas.2209123120",
+   "type": "journal-article",
+   "title": [
+    "Nightly sleep duration predicts grade point average in the first year of college"
+   ],
+   "author": [
+    {
+     "given": "J. David",
+     "family": "Creswell"
+    },
+    {
+     "given": "Michael J.",
+     "family": "Tumminia"
+    },
+    {
+     "given": "Stephen",
+     "family": "Price"
+    },
+    {
+     "given": "Yasaman",
+     "family": "Sefidgar"
+    },
+    {
+     "given": "Sheldon",
+     "family": "Cohen"
+    },
+    {
+     "given": "Yiyi",
+     "family": "Ren"
+    },
+    {
+     "given": "Jennifer",
+     "family": "Brown"
+    },
+    {
+     "given": "Anind K.",
+     "family": "Dey"
+    },
+    {
+     "given": "Janine M.",
+     "family": "Dutcher"
+    },
+    {
+     "given": "Daniella",
+     "family": "Villalba"
+    },
+    {
+     "given": "Jennifer",
+     "family": "Mankoff"
+    },
+    {
+     "given": "Xuhai",
+     "family": "Xu"
+    },
+    {
+     "given": "Kasey",
+     "family": "Creswell"
+    },
+    {
+     "given": "Afsaneh",
+     "family": "Doryab"
+    },
+    {
+     "given": "Stephen",
+     "family": "Mattingly"
+    },
+    {
+     "given": "Aaron",
+     "family": "Striegel"
+    },
+    {
+     "given": "David",
+     "family": "Hachen"
+    },
+    {
+     "given": "Gonzalo",
+     "family": "Martinez"
+    },
+    {
+     "given": "Marsha C.",
+     "family": "Lovett"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      13
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      2,
+      13
+     ]
+    ]
+   },
+   "container-title": [
+    "Proceedings of the National Academy of Sciences"
+   ],
+   "volume": "120",
+   "issue": "8",
+   "article-number": "e2209123120",
+   "is-referenced-by-count": 51,
+   "abstract": "Academic achievement in the first year of college is critical for setting students on a pathway toward long-term academic and life success, yet little is known about the factors that shape early college academic achievement. Given the important role sleep plays in learning and memory, here we extend this work to evaluate whether nightly sleep duration predicts change in end-of-semester grade point average (GPA). First-year college students from three independent universities provided sleep actigraphy for a month early in their winter/spring academic term across five studies. Findings showed that greater early-term total nightly sleep duration predicted higher end-of-term GPA, an effect that persisted even after controlling for previous-term GPA and daytime sleep. Specifically, every additional hour of average nightly sleep duration early in the semester was associated with an 0.07 increase in end-of-term GPA. Sensitivity analyses using sleep thresholds also indicated that sleeping less than 6 h each night was a period where sleep shifted from helpful to harmful for end-of-term GPA, relative to previous-term GPA. Notably, predictive relationships with GPA were specific to total nightly sleep duration, and not other markers of sleep, such as the midpoint of a student’s nightly sleep window or bedtime timing variability. These findings across five studies establish nightly sleep duration as an important factor in academic success and highlight the potential value of testing early academic term total sleep time interventions during the formative first year of college.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "license_name": "CC BY-NC-ND 4.0",
+   "abstract_clean": true
+  },
+  "10.2147/nss.s62907": {
+   "DOI": "10.2147/nss.s62907",
+   "type": "journal-article",
+   "title": [
+    "Causes and consequences of sleepiness among college students"
+   ],
+   "author": [
+    {
+     "given": "Shelley",
+     "family": "Hershner"
+    },
+    {
+     "given": "Ron",
+     "family": "Chervin"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2014,
+      6
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2014,
+      6
+     ]
+    ]
+   },
+   "container-title": [
+    "Nature and Science of Sleep"
+   ],
+   "page": "73",
+   "is-referenced-by-count": 552,
+   "abstract": "Daytime sleepiness, sleep deprivation, and irregular sleep schedules are highly prevalent among college students, as 50% report daytime sleepiness and 70% attain insufficient sleep. The consequences of sleep deprivation and daytime sleepiness are especially problematic to college students and can result in lower grade point averages, increased risk of academic failure, compromised learning, impaired mood, and increased risk of motor vehicle accidents. This article reviews the current prevalence of sleepiness and sleep deprivation among college students, contributing factors for sleep deprivation, and the role of sleep in learning and memory. The impact of sleep and sleep disorders on academics, grade point average, driving, and mood will be examined. Most importantly, effective and viable interventions to decrease sleepiness and sleep deprivation through sleep education classes, online programs, encouragement of naps, and adjustment of class time will be reviewed. This paper highlights that addressing sleep issues, which are not often considered as a risk factor for depression and academic failure, should be encouraged. Promotion of university and college policies and class schedules that encourage healthy and adequate sleep could have a significant impact on the sleep, learning, and health of college students. Future research to investigate effective and feasible interventions, which disseminate both sleep knowledge and encouragement of healthy sleep habits to college students in a time and cost effective manner, is a priority.",
+   "abstract_source": "Europe PMC",
+   "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "license_name": "CC BY-NC 3.0",
+   "abstract_clean": true
+  },
+  "10.1016/j.smrv.2005.11.001": {
+   "DOI": "10.1016/j.smrv.2005.11.001",
+   "type": "journal-article",
+   "title": [
+    "Sleep loss, learning capacity and academic performance"
+   ],
+   "author": [
+    {
+     "given": "G",
+     "family": "CURCIO"
+    },
+    {
+     "given": "M",
+     "family": "FERRARA"
+    },
+    {
+     "given": "L",
+     "family": "DEGENNARO"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2006,
+      10
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2006,
+      10
+     ]
+    ]
+   },
+   "container-title": [
+    "Sleep Medicine Reviews"
+   ],
+   "volume": "10",
+   "issue": "5",
+   "page": "323-337",
+   "is-referenced-by-count": 1027,
+   "license": "https://www.elsevier.com/tdm/userlicense/1.0/"
+  },
+  "10.1080/07448481.2010.483708": {
+   "DOI": "10.1080/07448481.2010.483708",
+   "type": "journal-article",
+   "title": [
+    "The Prevalence of Sleep Disorders in College Students: Impact on Academic Performance"
+   ],
+   "author": [
+    {
+     "given": "Jane F.",
+     "family": "Gaultney"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2010,
+      9,
+      23
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2010,
+      9,
+      23
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of American College Health"
+   ],
+   "volume": "59",
+   "issue": "2",
+   "page": "91-97",
+   "is-referenced-by-count": 465,
+   "license": ""
+  },
+  "10.1007/s11325-009-0282-2": {
+   "DOI": "10.1007/s11325-009-0282-2",
+   "type": "journal-article",
+   "title": [
+    "Early to bed, early to rise! Sleep habits and academic performance in college students"
+   ],
+   "author": [
+    {
+     "given": "Arne H.",
+     "family": "Eliasson"
+    },
+    {
+     "given": "Christopher J.",
+     "family": "Lettieri"
+    },
+    {
+     "given": "Arn H.",
+     "family": "Eliasson"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2009,
+      7,
+      15
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2009,
+      7,
+      15
+     ]
+    ]
+   },
+   "container-title": [
+    "Sleep and Breathing"
+   ],
+   "volume": "14",
+   "issue": "1",
+   "page": "71-75",
+   "is-referenced-by-count": 116,
+   "license": "http://www.springer.com/tdm"
+  },
+  "10.1016/j.sleepx.2019.100005": {
+   "DOI": "10.1016/j.sleepx.2019.100005",
+   "type": "journal-article",
+   "title": [
+    "Insomnia, sleep duration and academic performance: a national survey of Norwegian college and university students"
+   ],
+   "author": [
+    {
+     "given": "Øystein",
+     "family": "Vedaa"
+    },
+    {
+     "given": "Eilin K.",
+     "family": "Erevik"
+    },
+    {
+     "given": "Mari",
+     "family": "Hysing"
+    },
+    {
+     "given": "Amie C.",
+     "family": "Hayley"
+    },
+    {
+     "given": "Børge",
+     "family": "Sivertsen"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2019,
+      12
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "Sleep Medicine: X"
+   ],
+   "volume": "1",
+   "page": "100005",
+   "article-number": "100005",
+   "is-referenced-by-count": 54,
+   "abstract": "Objective The aim of this study was to evaluate the associations between insomnia, sleep duration and self-reported academic performance/failure in a large sample of Norwegian college and university students. Methods This cross-sectional survey comprised 50,054 full-time students (69% women) aged 18-35 years (mean age 23.2, standard deviation (SD) = 3.3), with a response rate of 31%. Binary logistic regression analyses were conducted to examine the associations between the independent variables, an approximation of the insomnia disorder and sleep duration, and the dependent variables, failed examinations and delayed study progress. Results The results showed that insomnia was associated with a higher risk of failed examinations (adjusted for background variables, odds ratio (OR adjusted ) = 1.31, 95% confidence interval (CI) 1.25-1.37, p adjusted = 1.32, 95% CI: 1.22-1.42, p adjusted = 1.46, 95% CI: 1.33-1.63, p adjusted = 1.53, 95% CI: 1.33-1.75, p < 0.001, respectively). Insomnia and deviations from an optimal sleep duration may have notable consequences for academic success in higher education.",
+   "abstract_source": "Europe PMC",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "license_name": "CC BY-NC-ND 4.0",
+   "abstract_clean": true
+  },
+  "10.2196/77796": {
+   "DOI": "10.2196/77796",
+   "type": "journal-article",
+   "title": [
+    "Associations Between Both Smartphone Addiction and Objectively Measured Smartphone Use and Sleep Quality and Duration Among University Students: Cross-Sectional Study"
+   ],
+   "author": [
+    {
+     "given": "Jian",
+     "family": "Yin"
+    },
+    {
+     "given": "Xuanyi",
+     "family": "Tang"
+    },
+    {
+     "given": "Zeshi",
+     "family": "Liu"
+    },
+    {
+     "given": "Yangyang",
+     "family": "Gong"
+    },
+    {
+     "given": "Hui",
+     "family": "Yang"
+    },
+    {
+     "given": "Yanping",
+     "family": "Zhang"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      11,
+      25
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      11,
+      25
+     ]
+    ]
+   },
+   "container-title": [
+    "JMIR Mental Health"
+   ],
+   "volume": "12",
+   "page": "e77796-e77796",
+   "article-number": "v12i4e77796",
+   "is-referenced-by-count": 20,
+   "abstract": "Abstract Background The impact of smartphone use on sleep remains intensely debated. Most existing studies have used self-reported smartphone use data. Moreover, few studies have simultaneously examined associations between both smartphone addiction and objectively measured smartphone use and sleep, and the dose-response relationship between smartphone use and risk of poor sleep has been consistently overlooked, requiring systematic and further research on this topic. Objective This study aimed to examine the associations between smartphone addiction and objectively measured smartphone use and sleep quality and duration. Methods This cross-sectional study enrolled 17,713 participants from a university in China. We assessed objective smartphone screen time and unlocks by collecting screenshots of use records and measured smartphone addiction using a validated questionnaire. Sleep quality and duration were estimated via the Pittsburgh Sleep Quality Index. Binary logistic regression, linear regression, and restricted cubic spline regression models were used for the analyses. Results A total of 14.3% (2533/17,713) of the participants met the criterion for poor sleep, with a mean sleep duration of 507.1 (SD 103.2) minutes per night. Notably, university students with smartphone addiction exhibited 184% higher risk of poor sleep (odds ratio [OR] 2.84, 95% CI 2.59-3.11) and a 15.47-minute–shorter nighttime sleep duration (β = –15.47, 95% CI −18.53 to −12.42) compared to those without smartphone addiction. Regarding objectively measured smartphone use, participants with ≥63 hours per week of smartphone screen time had 22% higher odds of poor sleep (OR 1.22, 95% CI 1.08-1.37) and a 6.66-minute–shorter nighttime sleep duration (β = –6.66, 95% CI −10.19 to −3.13) compared to those with 0 to 21 hours of screen time per week, whereas those with approximately 21 to 42 hours per week of smartphone screen time had a 5.47-minute–longer nighttime sleep duration (β = 5.47, 95% CI 1.28-9.65). Similarly, compared to those with 0 to 50 smartphone unlocks per week, participants with ≥400 smartphone unlocks per week showed 61% higher odds of poor sleep (OR 1.61, 95% CI 1.41-1.85) accompanied by a 4.09-minute–shorter nighttime sleep duration (β = –4.09, 95% CI −8.08 to −0.09), whereas those with approximately 50 to 150 smartphone unlocks per week had a 5.84-minute–longer sleep duration (β = 5.84, 95% CI 2.32-9.36). An inverted U–shaped association between smartphone screen time and sleep duration was observed ( P <.001 for nonlinearity). Conclusions Smartphone addiction, excessive objectively measured smartphone screen time, and unlocks are positively associated with both sleep quality and duration. Restricted cubic spline analyses revealed different nuanced dose-response relationships, with an inverted U–shaped association observed between smartphone screen time and sleep duration.",
+   "abstract_source": "Crossref",
+   "license": "",
+   "license_epmc": "cc by",
+   "license_name": "CC BY（Europe PMC 標示，沒寫版本）",
+   "abstract_clean": true
+  },
+  "10.4103/shb.shb_44_18": {
+   "DOI": "10.4103/shb.shb_44_18",
+   "type": "journal-article",
+   "title": [
+    "Relationships among Health-Related Behaviors, Smartphone Dependence, and Sleep Duration in Female Junior College Students"
+   ],
+   "author": [
+    {
+     "given": "Shang-Yu",
+     "family": "Yang"
+    },
+    {
+     "given": "Kai-Li",
+     "family": "Chen"
+    },
+    {
+     "given": "Pin-Hsuan",
+     "family": "Lin"
+    },
+    {
+     "given": "Po-Yu",
+     "family": "Wang"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2019,
+      1
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Asian Journal of Social Health and Behavior"
+   ],
+   "volume": "2",
+   "issue": "1",
+   "page": "26-31",
+   "is-referenced-by-count": 22,
+   "license": ""
+  },
+  "10.3389/fpubh.2026.1894257": {
+   "DOI": "10.3389/fpubh.2026.1894257",
+   "type": "journal-article",
+   "title": [
+    "The chain mediation effect of self-regulation and pre-sleep smartphone use on the relationship between smartphone dependence and bedtime procrastination among college students"
+   ],
+   "author": [
+    {
+     "given": "Wangqing",
+     "family": "Liu"
+    },
+    {
+     "given": "Zhou",
+     "family": "Yuan"
+    },
+    {
+     "given": "Shangfu",
+     "family": "Li"
+    },
+    {
+     "given": "Yun",
+     "family": "Chen"
+    },
+    {
+     "given": "Hangjiang",
+     "family": "Liu"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      4
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      8,
+      4
+     ]
+    ]
+   },
+   "container-title": [
+    "Frontiers in Public Health"
+   ],
+   "volume": "14",
+   "article-number": "1894257",
+   "is-referenced-by-count": 1,
+   "abstract": "Smartphone dependence and bedtime procrastination are prevalent behavioral issues among college students, yet the psychological mechanisms linking them remain underexplored. This study investigated the chain mediating roles of self-regulation and pre-sleep smartphone use in the relationship between smartphone dependence and bedtime procrastination. A sample of 1,482 Chinese college students completed validated measures of smartphone dependence, self-regulation, pre-sleep smartphone use, and bedtime procrastination. Structural equation modeling and bootstrap analyses (5,000 resamples) were employed, controlling for gender and academic year. Results revealed that smartphone dependence positively predicted bedtime procrastination (standardized total effect of 0.56; direct effect of 0.21, p < 0.001). Both self-regulation and pre-sleep smartphone use served as significant independent mediators. More importantly, the serial mediation pathway—smartphone dependence → self-regulation → pre-sleep smartphone use → bedtime procrastination—was also significant, with a total indirect effect; the aggregate total indirect effect across all three mediation pathways was 0.35. Critically, the serial indirect pathway—smartphone dependence → self-regulation → pre-sleep smartphone use → bedtime procrastination—was statistically significant with a modest standardized coefficient of 0.07. Robustness checks supported the stability of the model. Multi-group analyses further showed that the path from smartphone dependence to pre-sleep smartphone use was stronger among female students than among male students (β = 0.55 vs. β = 0.42), whereas the effects of smartphone dependence on self-regulation (β = −0.35 vs. β = −0.15) and pre-sleep smartphone use (β = 0.60 vs. β = 0.40) were stronger among lower-grade students than among higher-grade students. These findings clarify the multi-path behavioral mechanism from smartphone dependence to bedtime procrastination, highlighting self-regulation and pre-sleep smartphone use as critical intervention targets. Limitations include cross-sectional design and self-report data, warranting future longitudinal and objective assessments.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.1038/s41598-026-42454-7": {
+   "DOI": "10.1038/s41598-026-42454-7",
+   "type": "journal-article",
+   "title": [
+    "Impact of smartphone use duration before bedtime on university students’ sleep quality, total and concentration performances, and reaction time"
+   ],
+   "author": [
+    {
+     "given": "Zohreh",
+     "family": "Fallahmorad"
+    },
+    {
+     "given": "Ali Safari",
+     "family": "Variani"
+    },
+    {
+     "given": "Mohammad Amin",
+     "family": "Hematgar"
+    },
+    {
+     "given": "Mehrdad",
+     "family": "Kouhi"
+    },
+    {
+     "given": "Sakineh",
+     "family": "Varmazyar"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      14
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      5,
+      14
+     ]
+    ]
+   },
+   "container-title": [
+    "Scientific Reports"
+   ],
+   "volume": "16",
+   "issue": "1",
+   "article-number": "22149",
+   "is-referenced-by-count": 0,
+   "abstract": "From a neurophysiological perspective, using a smartphone before bedtime may impact sleep quality and cognitive performance. This is because it can suppress melatonin production due to exposure to light. These effects can impact attention, information processing, and reaction time. This study aimed to investigate the impact of smartphone usage duration before bedtime on the sleep quality, total performance, concentration, and reaction time of university students. A total of 263 university students participated in the study. After applying inclusion and exclusion criteria, a final sample of 187 participants was selected for analysis. The PSQI questionnaire was used to assess the participants' sleep quality. Reaction time was evaluated through the ruler drop test. Total and concentration performances were measured using the U-cancellation software. Total performance (TP) is defined as the total number of items presented minus the number of errors (misses and false alarms). On average, students spend 75.78 min using their smartphones with the light on before bedtime, and 38.50 min with the light off. 70.1% (n = 131) of students reported poor sleep quality (score ≥ 5). The mean total and concentration performances were evaluated in the letter test (281.32 and 134.63) and picture test (281.49 and 135.63), respectively. 39.6% of students had reaction times categorized as below average or average. There was a significant positive correlation of moderate and weak strength between the duration of smartphone use before bedtime in both situations with the light on/off and sleep quality (r = 0.49, r = 0.33, p = 0.000) as well as reaction time (r = 0.47, r = 0.37, p = 0.000). Additionally, a significant inverse relationship was found between smartphone usage before bedtime and total performance (r = - 0.15, p = 0.037) and concentration (r = - 0.19, p = 0.009) letters. Students who use smartphones for over 1 h before bedtime with the light on, or for over 30 min with the light off, have 2.4 (CI:1.131-5.340; p = 0.023) to 3.7 (CI: 1.753-8.105; p = 0.001) times higher odds of experiencing poor sleep quality. In this sample, using smartphones for more than 60 min before bedtime, with the lights on, and for more than 30 min with the lights off, can be associated with higher odds of lower sleep quality. Furthermore, long-term smartphone use may be linked with prolonged reaction times, leading to slower responses among students. Additionally, smartphone usage may have a negative impact on their total performance and concentration. These thresholds should be interpreted with caution as they are derived from a specific sample and require further validation in larger and more diverse populations to confirm their generalizability.",
+   "abstract_source": "Europe PMC",
+   "license": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "license_name": "CC BY-NC-ND 4.0",
+   "abstract_clean": true
+  },
+  "10.1080/15402002.2025.2544969": {
+   "DOI": "10.1080/15402002.2025.2544969",
+   "type": "journal-article",
+   "title": [
+    "The Interaction of Chronotype and Sleep Duration in the Association Between Smartphone Usage Time and Problematic Smartphone Use in Early Adolescents"
+   ],
+   "author": [
+    {
+     "given": "Jaejin",
+     "family": "Kang"
+    },
+    {
+     "given": "Boram",
+     "family": "Kwon"
+    },
+    {
+     "given": "Il-Hyun",
+     "family": "Lee"
+    },
+    {
+     "given": "Gyungjoo",
+     "family": "Lee"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      29
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      8,
+      29
+     ]
+    ]
+   },
+   "container-title": [
+    "Behavioral Sleep Medicine"
+   ],
+   "volume": "23",
+   "issue": "6",
+   "page": "893-905",
+   "is-referenced-by-count": 0,
+   "license": ""
+  },
+  "10.26689/ijgpn.v3ispecial.13938": {
+   "DOI": "10.26689/ijgpn.v3ispecial.13938",
+   "type": "journal-article",
+   "title": [
+    "The Impact of Smartphone Use before Bedtime on Sleep Quality among College Students: A Review"
+   ],
+   "author": [
+    {
+     "given": "Guhui",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shiqi",
+     "family": "Huang"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      31
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2025,
+      12,
+      31
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of General Practice Nursing"
+   ],
+   "volume": "3",
+   "issue": "Special",
+   "page": "166-173",
+   "is-referenced-by-count": 1,
+   "license": ""
+  },
+  "10.3389/fcomm.2022.900257": {
+   "DOI": "10.3389/fcomm.2022.900257",
+   "type": "journal-article",
+   "title": [
+    "The Mediating Effect of Social Anxiety on the Relationship Between Social Media Use and Body Dissatisfaction Among University Students"
+   ],
+   "author": [
+    {
+     "given": "Yosra",
+     "family": "Jarrar"
+    },
+    {
+     "given": "Ayodeji O.",
+     "family": "Awobamise"
+    },
+    {
+     "given": "Gabriel E.",
+     "family": "Nweke"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2022,
+      4,
+      29
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2022,
+      4,
+      29
+     ]
+    ]
+   },
+   "container-title": [
+    "Frontiers in Communication"
+   ],
+   "volume": "7",
+   "article-number": "900257",
+   "is-referenced-by-count": 12,
+   "abstract": "Body dissatisfaction has become increasingly common among women and young adults and has only become worse in the digital age, where people have increased access to social media and are in constant competition and comparisons with their “friends” on their different social media platforms. While several studies have looked at the relationship between social media and body dissatisfaction, there is an obvious dearth of empirical studies on the mediating role of social anxiety- a gap this study hoped to address. Using a cross-sectional research design, this study examined the mediating role of social anxiety on the relationship between social media usage and body dissatisfaction. The sample consisted of 432 students from Kampala International University and Victoria University in Uganda. The findings show a significant positive relationship between social media usage and body dissatisfaction. The findings prove that heavy users of social media are significantly more likely to suffer from body dissatisfaction. In a similar vein, the findings show that there is a significant positive relationship between social media usage and social anxiety. This suggests that people that frequently make use of social media have a much higher chance of suffering from social anxiety, that is the inability or difficulty to engage in social interactions, than people that rarely or moderately make use of social media. Finally, findings show that social anxiety mediates the relationship between social media usage and body dissatisfaction. It indicates that people with high levels of social anxiety are more likely to suffer from body dissatisfaction as a direct result of heavy social media usage. These findings imply that although heavy users of social media tend to have a more negative perception of their body, if these same users can properly engage in social interactions, then this might mitigate the negative effects of social media usage (in terms of body dissatisfaction).",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.1177/00332941231190326": {
+   "DOI": "10.1177/00332941231190326",
+   "type": "journal-article",
+   "title": [
+    "Effects of Social Anxiety and Subjective Well-Being on Problematic Mobile Social Media Use in First-Year University Students: The Mediating Role of Self-Esteem"
+   ],
+   "author": [
+    {
+     "given": "Xiao",
+     "family": "Luo"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      7,
+      20
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      7,
+      20
+     ]
+    ]
+   },
+   "container-title": [
+    "Psychological Reports"
+   ],
+   "volume": "128",
+   "issue": "4",
+   "page": "2463-2483",
+   "is-referenced-by-count": 11,
+   "license": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+  },
+  "10.1097/md.0000000000050740": {
+   "DOI": "10.1097/md.0000000000050740",
+   "type": "journal-article",
+   "title": [
+    "The relationship between problematic social media use and psychological factors among university students with evaluation of ADHD, social anxiety and self-esteem"
+   ],
+   "author": [
+    {
+     "given": "Gamze",
+     "family": "Gürcan"
+    },
+    {
+     "given": "Latife Büşra",
+     "family": "Çokaslan"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      18
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      9,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Medicine"
+   ],
+   "volume": "105",
+   "issue": "38",
+   "page": "e50740",
+   "is-referenced-by-count": 0,
+   "abstract": "Problematic social media use (PSMU) has been increasingly associated with various psychological vulnerabilities; however, findings remain mixed, particularly among university students and in non-Western contexts. This study aimed to examine the associations between PSMU and psychological factors including attention-deficit/hyperactivity disorder (ADHD) symptoms, social anxiety, and self-esteem among university students, as well as to explore the role of selected sociodemographic and usage-related characteristics. This cross-sectional study included 179 university students aged 18 to 25 years. Participants completed a sociodemographic and clinical information form, the Social Media Addiction Scale–Adult Form, Adult Attention-Deficit/Hyperactivity Disorder Self-Report Scale, Liebowitz Social Anxiety Scale, and Rosenberg Self-Esteem Scale–Short Form. Statistical analyses were conducted using SPSS v22.0. Spearman correlation analyses and group comparisons were performed, with statistical significance set at P < .05. Mean daily screen time was 352.29 ± 156.41 minutes, significantly higher than the global average. Social media addiction scale scores positively correlated with ADHD symptoms ( r = 0.412, P < .001), social anxiety ( r = 0.395, P < .001), and low self-esteem ( r = 0.221, P = .03). Participants who found it easier to communicate on social media exhibited higher social anxiety scores. The use of social media with hidden identities or fake accounts was associated with increased screen time, social media addiction severity, and social anxiety. The findings indicate that problematic social media use among university students is closely associated with psychological vulnerabilities, particularly ADHD symptoms and social anxiety, whereas the role of self-esteem appears more nuanced. These results support the conceptualization of PSMU as a multidimensional phenomenon influenced by individual psychological traits and usage-related behaviors rather than by time spent online alone. By providing data from a non-Western university student population, this study contributes to the cultural generalizability of existing literature and highlights the importance of considering multiple psychological domains when addressing problematic social media use.",
+   "abstract_source": "Crossref",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+   "license_name": "CC BY-NC 4.0",
+   "abstract_clean": true
+  },
+  "10.1016/j.addbeh.2025.108515": {
+   "DOI": "10.1016/j.addbeh.2025.108515",
+   "type": "journal-article",
+   "title": [
+    "Reciprocal relationships among problematic social media use, depression, and social anxiety of Chinese university students: Disentangling between- and within-person effects"
+   ],
+   "author": [
+    {
+     "given": "Ziwei",
+     "family": "Ren"
+    },
+    {
+     "given": "Hui",
+     "family": "Lu"
+    },
+    {
+     "given": "Peng",
+     "family": "Zheng"
+    },
+    {
+     "given": "Huijuan",
+     "family": "Lu"
+    },
+    {
+     "given": "Zixin",
+     "family": "Su"
+    },
+    {
+     "given": "Ziyou",
+     "family": "Huang"
+    },
+    {
+     "given": "Yun",
+     "family": "Wu"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "container-title": [
+    "Addictive Behaviors"
+   ],
+   "volume": "172",
+   "page": "108515",
+   "article-number": "108515",
+   "is-referenced-by-count": 10,
+   "license": "https://www.elsevier.com/tdm/userlicense/1.0/"
+  },
+  "10.3390/healthcare14203537": {
+   "DOI": "10.3390/healthcare14203537",
+   "type": "journal-article",
+   "title": [
+    "Problematic Social Media Use and Insomnia Severity Among Saudi University Students: Cross-Sectional Indirect-Association Analyses Involving Fatigue and Anxiety"
+   ],
+   "author": [
+    {
+     "given": "Mohammad Saud",
+     "family": "Alotaibi"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      20
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      10,
+      20
+     ]
+    ]
+   },
+   "container-title": [
+    "Healthcare"
+   ],
+   "volume": "14",
+   "issue": "20",
+   "page": "3537",
+   "is-referenced-by-count": 0,
+   "abstract": "Purpose: This study sought to examine cross-sectional associations of problematic social media use with insomnia severity and to estimate indirect associations involving fatigue and anxiety under a hypothesized statistical ordering among Saudi university students. Methods: A cross-sectional online survey of 430 Saudi undergraduate social media users used the Bergen Social Media Addiction Scale, Fatigue Severity Scale, Depression Anxiety Stress Scales anxiety subscale, and Athens Insomnia Scale. Gender and daily social media-use duration were included as covariates in the primary observed-score regression path models; age was examined as a sensitivity covariate. Bootstrapped indirect associations, a paired-bootstrap contrast between two alternative concurrent-mediator specifications, and ordinal confirmatory-factor-analysis sensitivity analyses were conducted. These analyses do not establish temporal order. Results: Problematic social media use was associated with fatigue (B = 0.161, p < 0.001), anxiety (B = 0.388, p < 0.001), and insomnia severity (B = 0.161, p < 0.001) after adjustment. In the hypothesized fatigue-first decomposition, the fatigue-to-anxiety indirect association was B = 0.072, 95% CI [0.045, 0.105]. Its paired numerical difference from the reverse-order decomposition was B = 0.045, 95% CI [0.013, 0.083]. The AIS two-factor measurement sensitivity model fit better than the one-factor model. Daily social media-use duration was not robust across sensitivity analyses. Conclusions: Problematic social media use, fatigue, anxiety, and insomnia severity were concurrently associated in this sample. The indirect-effect decompositions are statistical descriptions of cross-sectional covariation, not evidence of a temporal, causal, or clinical sequence; longitudinal and experimental studies are needed.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.3389/fpsyg.2026.1995747": {
+   "DOI": "10.3389/fpsyg.2026.1995747",
+   "type": "journal-article",
+   "title": [
+    "Problematic social media use and academic burnout among university students: the mediating role of anxiety and the moderating role of physical activity"
+   ],
+   "author": [
+    {
+     "given": "Zhuowei",
+     "family": "Li"
+    },
+    {
+     "given": "Yuan",
+     "family": "Nie"
+    },
+    {
+     "given": "Xiuwei",
+     "family": "Yu"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      4
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      11,
+      4
+     ]
+    ]
+   },
+   "container-title": [
+    "Frontiers in Psychology"
+   ],
+   "volume": "17",
+   "article-number": "1995747",
+   "is-referenced-by-count": 0,
+   "abstract": "Background Problematic social media use (PSMU) has increasingly been identified as a behavioral risk factor for academic burnout among university students, yet the psychological mechanism that may account for this association and the conditions under which it is weaker remain unclear. This study examined whether anxiety carries part of the association between PSMU and academic burnout, and whether physical activity moderates the strength of this association. Methods A cross-sectional online survey was administered to 2,572 students at one university in Changsha, China, using the Bergen Social Media Addiction Scale (BSMAS), the Generalized Anxiety Disorder Scale (GAD-7), the Physical Activity Rating Scale-3 (PARS-3), and the Learning Burnout Scale for College Students. After adjustment for age, gender, and socioeconomic status (SES), a moderated mediation model was estimated using Model 5 of the PROCESS macro, with PSMU as the focal predictor, anxiety as the mediator, academic burnout as the outcome, and physical activity as the moderator of the residual direct path. Results PSMU was positively associated with academic burnout; at the mean level of physical activity, the conditional association was B = 0.260 ( p < 0.001). The indirect association through anxiety was 0.087, 95% CI [0.070, 0.105], corresponding to 25.1% of the conditional total association at the mean of the moderator; this proportion is reported as a descriptive quantity and is not given a causal interpretation. Physical activity moderated the residual association (interaction term B = −0.120, p < 0.001), such that the association was strongest among students with the lowest observed physical activity ( B = 0.351) and weakest, though still statistically significant, among those one SD above the mean ( B = 0.140). Conclusion Higher physical activity was associated with a weaker positive association between PSMU and academic burnout, but it did not eliminate this association; physical activity therefore cannot substitute for efforts that target problematic use itself. Because all variables were measured at a single time point, these findings describe patterns of covariation rather than causal effects. They suggest that reducing problematic use and promoting physical activity may be complementary goals, although no intervention was tested.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.1123/jpah.5.4.516": {
+   "DOI": "10.1123/jpah.5.4.516",
+   "type": "journal-article",
+   "title": [
+    "Vigorous Physical Activity and Depressive Symptoms in College Students"
+   ],
+   "author": [
+    {
+     "given": "Vanessa J.",
+     "family": "Harbour"
+    },
+    {
+     "given": "Timothy K.",
+     "family": "Behrens"
+    },
+    {
+     "given": "Han S.",
+     "family": "Kim"
+    },
+    {
+     "given": "Connie L.",
+     "family": "Kitchens"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2008,
+      7
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2008,
+      7
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Physical Activity and Health"
+   ],
+   "volume": "5",
+   "issue": "4",
+   "page": "516-526",
+   "is-referenced-by-count": 19,
+   "license": ""
+  },
+  "10.3389/fpsyg.2026.1704433": {
+   "DOI": "10.3389/fpsyg.2026.1704433",
+   "type": "journal-article",
+   "title": [
+    "Physical activity and depressive symptoms among college students: positive mental health as a mediator"
+   ],
+   "author": [
+    {
+     "given": "Yizhou",
+     "family": "Chen"
+    },
+    {
+     "given": "Jie",
+     "family": "Zhang"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      22
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      22
+     ]
+    ]
+   },
+   "container-title": [
+    "Frontiers in Psychology"
+   ],
+   "volume": "17",
+   "article-number": "1704433",
+   "is-referenced-by-count": 3,
+   "abstract": "Introduction Numerous studies confirm that physical activity alleviates depressive symptoms in college students, but the underlying mechanisms remain unclear. This study aimed to explore whether positive mental health mediates the relationship between physical activity and depressive symptoms. Methods A cross-sectional online survey was conducted among 3,140 college students, who completed self-report questionnaires on physical activity, positive mental health, and depressive symptoms. Data were analyzed using SPSS 29.0 and AMOS 29.0 with structural equation modeling. Results Results showed 69.39% of participants had low physical activity, and 19.24% reported clinically significant depressive symptoms. The findings showed significant correlations among the three variables, with positive mental health strongly associated with reduced depressive symptoms. Bootstrap mediation analysis (5,000 iterations) confirmed a mediating role of positive mental health. Discussion This study advances theoretical understanding by identifying positive mental health as one possible pathway linking physical activity to better mental health outcomes. Due to the effect is small, the results should be interpreted cautiously. The findings provide conceptual support for integrating positive mental health promotion into physical activity-based interventions targeting college students’ depressive symptoms, with no causal inferences implied due to the cross-sectional design.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.3389/fpsyg.2025.1726761": {
+   "DOI": "10.3389/fpsyg.2025.1726761",
+   "type": "journal-article",
+   "title": [
+    "Physical activity, resilience, and depressive symptoms in Chinese college students: gender differences in mediating pathways'"
+   ],
+   "author": [
+    {
+     "given": "Junshuai",
+     "family": "Xu"
+    },
+    {
+     "given": "Yi",
+     "family": "Yang"
+    },
+    {
+     "given": "Xiudong",
+     "family": "Wei"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      26
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2026,
+      1,
+      26
+     ]
+    ]
+   },
+   "container-title": [
+    "Frontiers in Psychology"
+   ],
+   "volume": "16",
+   "article-number": "1726761",
+   "is-referenced-by-count": 6,
+   "abstract": "Objective This study aims to explore the relationship between physical activity and depression levels among college students, while examining the mediating role of resilience and the impact of gender differences. Methods Using measurement tools such as the Physical Activity Rating Scale (PARS-3), the Self-Rating Depression Scale (SDS), and the Adolescent Resilience Scale, a questionnaire survey was conducted among 2,000 college students in Chongqing, China. The data were processed and analyzed using SPSS 26.0, including difference analysis, correlation analysis, regression analysis, and Bootstrap analysis, and the structural equation model was established using AMOS 26.0 software. Results (1) From the perspective of gender differences, male college students exhibit a significantly higher level of physical activity than female students, while also demonstrating significantly lower levels of depression. (2) There is a significant correlation between physical activity, resilience, and depression levels of college students. (3) The level of physical activity exhibits a direct negative correlation with depression levels among college students, with resilience playing a partial mediating role between the two. (4) In the mediation models stratified by gender, physical activity demonstrates greater direct explanatory power for depression among male students, whereas female students exhibit a stronger mediated explanatory power. Conclusion Regular participation in physical activities is an important way to improve the mental health level of college students. As much as possible, college students should be encouraged and supported to participate in physical activities (such as organizing fun sports meetings, sports clubs), which holds positive direct or indirect implications for preventing or reducing the incidence of depression.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.3390/ijerph18105121": {
+   "DOI": "10.3390/ijerph18105121",
+   "type": "journal-article",
+   "title": [
+    "Longitudinal Effects of Motivation and Physical Activity on Depressive Symptoms among College Students"
+   ],
+   "author": [
+    {
+     "given": "Jie",
+     "family": "Zhang"
+    },
+    {
+     "given": "Xiangli",
+     "family": "Gu"
+    },
+    {
+     "given": "Xiaoxia",
+     "family": "Zhang"
+    },
+    {
+     "given": "Jihye",
+     "family": "Lee"
+    },
+    {
+     "given": "Mei",
+     "family": "Chang"
+    },
+    {
+     "given": "Tao",
+     "family": "Zhang"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      5,
+      12
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      5,
+      12
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of Environmental Research and Public Health"
+   ],
+   "volume": "18",
+   "issue": "10",
+   "page": "5121",
+   "is-referenced-by-count": 15,
+   "abstract": "High prevalence of depression and physical inactivity have been consistently reported among college students, especially in females. Guided by Lubans et al.’s conceptual framework, the primary purpose of this study was to examine the longitudinal relationships of PA motivation with leisure-time PA and depressive symptoms among college students over one academic year. Employing a longitudinal repeated measure design, 1004 college students in China were recruited in this study (28.3% males and 71.7% females; M age = 18.93 ± 0.64 years; 18–22 years old). Participants completed previously validated questionnaires assessing PA motivation (perceived competence beliefs and task values toward PA), leisure-time PA participation, and depressive symptoms in Fall 2016 (Time 1) and Fall 2017 (Time 2). Both male and female college students showed a significant increase of depressive symptoms from freshmen to sophomores (p < 0.05). The regression models indicated that perceived competence beliefs and task values toward PA were significant predictors of depressive symptoms at Time 2 (p < 0.05) after controlling for Time 1 measures in males and females, respectively. Physically active college students consistently demonstrated higher PA motivation, and they displayed fewer depressive symptoms compared to inactive peers over time (p < 0.05). The findings suggest sex-specified motivational intervention strategies and PA promotion programs/opportunities are needed to reduce depression symptoms among college students over time.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.3390/ijerph21040401": {
+   "DOI": "10.3390/ijerph21040401",
+   "type": "journal-article",
+   "title": [
+    "The Associations of Physical Activity and Health-Risk Behaviors toward Depressive Symptoms among College Students: Gender and Obesity Disparities"
+   ],
+   "author": [
+    {
+     "given": "Samantha",
+     "family": "Moss"
+    },
+    {
+     "given": "Xiaoxia",
+     "family": "Zhang"
+    },
+    {
+     "given": "Ziyad Ben",
+     "family": "Taleb"
+    },
+    {
+     "given": "Xiangli",
+     "family": "Gu"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      3,
+      26
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2024,
+      3,
+      26
+     ]
+    ]
+   },
+   "container-title": [
+    "International Journal of Environmental Research and Public Health"
+   ],
+   "volume": "21",
+   "issue": "4",
+   "page": "401",
+   "is-referenced-by-count": 6,
+   "abstract": "Engaging in health-risk behaviors (HRBs) may be correlated with depressive symptoms among college students, but these relationships require more research. The purpose of this study was to examine the associations of physical activity levels (i.e., light [LPA] and moderate–vigorous [MVPA]) and HRBs (i.e., sedentary behavior [screen-based and non-screen-based behavior] and cigarette and e-cigarette tobacco use) with depressive symptoms in a sample of college students. Physical activity levels and HRBs were assessed through validated questionnaires. In total, 366 students participated (Mage = 22.59 ± 3.54; 60.1% female; 52.9% normal weight). E-cigarette use in males (β = 0.23, p < 0.05) and screen-based sedentary behavior in females (β = 0.14, p < 0.05) showed significant predictive utility toward depressive symptoms. In the overweight/obese group, screen-based sedentary behaviors (β = 0.19, p < 0.05) and e-cigarette use (β = 0.23, p < 0.01) showed significant predictive utility toward depressive symptoms. Females reported higher levels of depressive symptoms (Mfemale = 18.23 vs. Mmale = 14.81; η2 = 0.03) and less MVPA (Mmale = 52.83 vs. Mfemale = 41.09; η2 = 0.06) than males. Enhancing mental health by improving physical activity and eliminating HRBs should be tailored toward at-risk demographics.",
+   "abstract_source": "Crossref",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "license_name": "CC BY 4.0",
+   "abstract_clean": true
+  },
+  "10.1080/07448481.2023.2252503": {
+   "DOI": "10.1080/07448481.2023.2252503",
+   "type": "journal-article",
+   "title": [
+    "How does change in leisure-time physical activity influence the growth trajectory of depressive symptoms in college students?"
+   ],
+   "author": [
+    {
+     "given": "Bo",
+     "family": "Shen"
+    },
+    {
+     "given": "Gaoyuan",
+     "family": "Cui"
+    },
+    {
+     "given": "Jin",
+     "family": "Bo"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      18
+     ]
+    ]
+   },
+   "published": {
+    "date-parts": [
+     [
+      2023,
+      9,
+      18
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of American College Health"
+   ],
+   "volume": "73",
+   "issue": "3",
+   "page": "1205-1212",
+   "is-referenced-by-count": 9,
+   "license": ""
+  }
+ },
+ "not_found": {
+  "10.1080/07448481.2019.9912345": "2026-11-30 查過，Crossref 與 doi.org 都沒有（練習 1 第 2 篇）",
+  "10.1016/j.smrv.2018.99.001": "2026-11-30 查過，Crossref 與 doi.org 都沒有（練習 1 第 4 篇）"
+ },
+ "practice1": "練習/AI給的文獻清單.txt 五篇：第 1、5 篇的 DOI 是 10.1038/s41539-019-0055-z、第 3 篇是 10.1073/pnas.2209123120（紀錄在 works 裡）；第 2、4 篇在 not_found。"
+}
